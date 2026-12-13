@@ -35,6 +35,8 @@ jobs:
         run: bash .github/check.sh bandit -r src
       - name: 7. Pytest
         run: bash .github/check.sh pytest -q
+      - name: Additional review of test findings
+        run: bash .github/check.sh python .github/audit_tests.py
       - name: Publish job summary
         if: always() && hashFiles('static-analysis.md') != ''
         run: cat static-analysis.md >> "$GITHUB_STEP_SUMMARY"

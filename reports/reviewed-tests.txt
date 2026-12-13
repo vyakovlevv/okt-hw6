@@ -1,0 +1,198 @@
+tests/ru/hse/client/TestServerClientSystem.py:34: unused method 'server_for_tests' (60% confidence)
+tests/ru/hse/client/TestServerClientSystem.py:48: B603 LOW process = Popen(
+tests/ru/hse/client/TestServerClientSystem.py:5: B404 LOW from subprocess import Popen, PIPE, TimeoutExpired
+tests/ru/hse/client/TestServerClientSystem.py:80: B101 LOW assert account is not None
+tests/ru/hse/client/TestServerClientSystem.py:81: B101 LOW assert type(account.active_session) is int
+tests/ru/hse/client/TestServerClientSystem.py:83: B101 LOW assert self.client.logout(account) is True
+tests/ru/hse/client/TestServerClientSystem.py:90: B101 LOW assert self.client.logout(account) is True
+tests/ru/hse/client/TestServerClientSystem.py:96: B101 LOW assert account is not None
+tests/ru/hse/client/TestServerClientSystem.py:97: B101 LOW assert type(account.active_session) is int
+tests/ru/hse/client/TestServerClientSystem.py:99: B101 LOW assert self.client.logout(account) is True
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:103: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:106: B101 LOW assert len(exceptions) == 1, "Количество ошибок должно быть ровно 1"
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:107: B101 LOW assert isinstance(
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:110: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:113: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:120: B105 LOW incorrect_password = "somePassword"
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:124: unused attribute 'side_effect' (60% confidence)
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:141: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:144: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:147: B101 LOW assert isinstance(
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:150: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:153: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:161: B105 LOW correct_password = "somePassword"
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:180: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:183: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:190: B105 LOW correct_password = "somePassword"
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:19: B105 LOW correct_password = "somePassword"
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:210: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:213: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:216: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:219: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:222: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:229: B105 LOW correct_password = "somePassword"
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:250: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:253: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:256: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:259: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:262: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:274: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:277: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:280: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:283: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:294: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:297: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:300: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:303: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:314: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:317: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:320: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:323: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:340: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:343: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:346: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:349: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:34: B101 LOW assert account is not None, "Account is null after succeed login"
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:352: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:35: B101 LOW assert account.active_session == correct_session, "Account session is incorrect"
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:366: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:369: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:36: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:372: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:375: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:378: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:392: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:395: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:398: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:401: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:404: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:411: B105 LOW correct_password = "somePassword"
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:434: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:437: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:43: B105 LOW incorrect_password = "wrongPassword"  # Исправлено: должно отличаться от корректного пароля в коде Java (в оригинале оба были somePassword)
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:440: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:443: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:446: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:63: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:66: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:72: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:75: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:86: B105 LOW incorrect_password = "somePassword"
+tests/ru/hse/client/TestServerlessAccountModuleData.py:102: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountModuleData.py:105: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountModuleData.py:121: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountModuleData.py:124: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountModuleData.py:127: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountModuleData.py:152: B101 LOW assert response is not None, "Response is null for too-much call on withdraw"
+tests/ru/hse/client/TestServerlessAccountModuleData.py:153: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountModuleData.py:156: B101 LOW assert math.isclose(
+tests/ru/hse/client/TestServerlessAccountModuleData.py:187: B101 LOW assert response is not None, "Response is null for correct withdraw"
+tests/ru/hse/client/TestServerlessAccountModuleData.py:188: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountModuleData.py:191: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountModuleData.py:194: B101 LOW assert isinstance(
+tests/ru/hse/client/TestServerlessAccountModuleData.py:197: B101 LOW assert math.isclose(
+tests/ru/hse/client/TestServerlessAccountModuleData.py:227: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountModuleData.py:230: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountModuleData.py:233: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountModuleData.py:248: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountModuleData.py:251: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountModuleData.py:254: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountModuleData.py:277: B101 LOW assert response is not None, "Response is null for correct getBalance"
+tests/ru/hse/client/TestServerlessAccountModuleData.py:278: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountModuleData.py:27: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountModuleData.py:281: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountModuleData.py:284: B101 LOW assert isinstance(
+tests/ru/hse/client/TestServerlessAccountModuleData.py:287: B101 LOW assert math.isclose(
+tests/ru/hse/client/TestServerlessAccountModuleData.py:30: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountModuleData.py:318: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountModuleData.py:321: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountModuleData.py:324: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountModuleData.py:336: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountModuleData.py:33: B101 LOW assert response.body is None, "Body should be null for connection error"
+tests/ru/hse/client/TestServerlessAccountModuleData.py:57: B101 LOW assert response is not None, "Response is null for correct deposit"
+tests/ru/hse/client/TestServerlessAccountModuleData.py:58: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountModuleData.py:61: B101 LOW assert (
+tests/ru/hse/client/TestServerlessAccountModuleData.py:64: B101 LOW assert isinstance(
+tests/ru/hse/client/TestServerlessAccountModuleData.py:67: B101 LOW assert math.isclose(
+tests/ru/hse/client/TestServerlessAccountModuleData.py:99: B101 LOW assert (
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:106: B105 LOW correct_password = "somePassword"
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:110: unused attribute 'side_effect' (60% confidence)
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:129: B101 LOW assert (
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:137: B105 LOW correct_password = "somePassword"
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:159: B101 LOW assert (
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:162: B101 LOW assert (
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:165: B101 LOW assert (
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:184: B101 LOW assert (
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:187: B101 LOW assert exc.response is not None, "not logged logout causes null response"
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:188: B101 LOW assert (
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:195: B105 LOW correct_password = "somePassword"
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:20: B105 LOW correct_password = "somePassword"
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:214: B101 LOW assert result is True, "Logout not succeed but it tends to be so"
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:226: B105 LOW correct_password = "somePassword"
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:247: B101 LOW assert (
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:250: B101 LOW assert (
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:257: B105 LOW correct_password = "somePassword"
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:264: unused attribute 'side_effect' (60% confidence)
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:281: B101 LOW assert (
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:284: B101 LOW assert exc.response is not None, "second attempt logout causes null response"
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:285: B101 LOW assert (
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:35: B101 LOW assert account is not None, "Account is null after succeed login"
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:36: B101 LOW assert (
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:51: B105 LOW correct_password = "somePassword"
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:69: B101 LOW assert (
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:76: B105 LOW correct_password = "somePassword"
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:99: B101 LOW assert (
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:123: B101 LOW assert (
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:126: B101 LOW assert (
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:133: B105 LOW correct_password = "somePassword"
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:153: B101 LOW assert (
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:160: B105 LOW correct_password = "somePassword"
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:184: B101 LOW assert (
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:191: B105 LOW correct_password = "somePassword"
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:19: B105 LOW correct_password = "somePassword"
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:221: B101 LOW assert (
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:224: B101 LOW assert (
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:231: B105 LOW correct_password = "somePassword"
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:267: B101 LOW assert (
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:282: B105 LOW correct_password = "somePassword"
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:304: B101 LOW assert (
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:319: B105 LOW correct_password = "somePassword"
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:325: unused attribute 'side_effect' (60% confidence)
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:349: B101 LOW assert (
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:356: B105 LOW correct_password = "somePassword"
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:379: B101 LOW assert (
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:382: B101 LOW assert (
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:385: B101 LOW assert (
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:392: B105 LOW correct_password = "somePassword"
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:417: B101 LOW assert (
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:41: B101 LOW assert start_balance == ret_balance, "Start balance not equal to expected one"
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:424: B105 LOW correct_password = "somePassword"
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:453: B101 LOW assert ret_balance == (
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:460: B105 LOW correct_password = "somePassword"
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:46: B105 LOW correct_password = "somePassword"
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:488: B101 LOW assert (
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:491: B101 LOW assert (
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:498: B105 LOW correct_password = "somePassword"
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:532: B101 LOW assert (
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:547: B105 LOW correct_password = "somePassword"
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:569: B101 LOW assert (
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:572: B101 LOW assert (
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:587: B105 LOW correct_password = "somePassword"
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:593: unused attribute 'side_effect' (60% confidence)
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:619: B101 LOW assert (
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:76: B101 LOW assert (
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:79: B101 LOW assert (
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:94: B105 LOW correct_password = "somePassword"
+tests/test_regressions.py:16: B101 LOW assert (decoded.code, decoded.body) == (Response.SUCCEED, body)
+tests/test_regressions.py:21: B101 LOW assert str(error) == "UNDEFINED ERROR[NOT LOGGED[details]]"
+tests/test_regressions.py:22: B101 LOW assert error.to_result_string() == "5|3|2|1|details"
+tests/test_regressions.py:27: B101 LOW assert Response.from_string(message).code == Response.UNDEFINED_ERROR
+tests/test_regressions.py:34: B101 LOW assert manager.login("user", "dummy") is None
+tests/test_regressions.py:35: B101 LOW assert manager.get_exceptions()[-1].response.code == Response.INCORRECT_RESPONSE
+tests/test_regressions.py:36: B101 LOW assert not manager.active_accounts
+tests/test_regressions.py:43: B101 LOW assert client.withdraw("alice", 7, 1.5).body == "done"
+tests/test_regressions.py:55: B101 LOW assert result.code == Response.CONNECTION_ERROR
+tests/test_regressions.py:56: B101 LOW assert post.call_args.kwargs.get("verify", True) is True
+tests/test_regressions.py:57: B101 LOW assert post.call_args.kwargs["timeout"]
+tests/test_regressions.py:62: B101 LOW assert ApiClient("https://example.invalid").ping("localhost", 1)
+tests/test_regressions.py:63: B101 LOW assert ping.call_count == 2
