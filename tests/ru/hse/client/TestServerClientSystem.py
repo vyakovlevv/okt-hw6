@@ -1,6 +1,6 @@
 import os
 import time
-import socket
+import requests
 import pytest
 from subprocess import Popen, PIPE, TimeoutExpired
 from pathlib import Path
@@ -9,16 +9,25 @@ from shutil import which
 
 from ru.hse.client.Client import Client
 
+LOCAL_URL = "http://127.0.0.1:7000"
 
-def _wait_port(host: str, port: int, timeout_s: float = 10.0) -> None:
-    deadline = time.time() + timeout_s
-    while time.time() < deadline:
+
+def _wait_api(process: Popen, timeout_s: float = 30) -> None:
+    # Jetty может открыть порт до регистрации маршрутов Javalin.
+    deadline = time.monotonic() + timeout_s
+    probe = {"login": uuid4().hex, "password": uuid4().hex}
+    while time.monotonic() < deadline:
+        if process.poll() is not None:
+            raise RuntimeError(f"Java exited with code {process.returncode}")
         try:
-            with socket.create_connection((host, port), timeout=0.3):
-                return
-        except OSError:
-            time.sleep(0.1)
-    raise RuntimeError(f"Server did not start on {host}:{port} within {timeout_s}s")
+            result = requests.post(f"{LOCAL_URL}/login", json=probe, timeout=1)
+        except (requests.ConnectionError, requests.Timeout):
+            time.sleep(0.2)
+            continue
+        if result.status_code == 200 and result.text.strip() == "3":
+            return
+        time.sleep(0.2)
+    raise RuntimeError(f"Login API not ready within {timeout_s}s")
 
 
 class TestServerClientSystem:
@@ -43,7 +52,7 @@ class TestServerClientSystem:
             text=True,
         )
         try:
-            _wait_port("127.0.0.1", 7000, timeout_s=30)
+            _wait_api(process)
             yield "local-server"
         finally:
             try:
@@ -57,7 +66,7 @@ class TestServerClientSystem:
                     process.wait()
 
     def setup_method(self):
-        self.client = Client(os.getenv("SERVER_URL", "http://localhost:7000"), None)
+        self.client = Client(os.getenv("SERVER_URL", LOCAL_URL), None)
 
     def test_client_register_success(self):
         # arrange

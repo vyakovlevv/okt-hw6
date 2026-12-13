@@ -11,11 +11,11 @@ jobs:
     env:
       PYTHONUTF8: "1"
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: "21"
@@ -39,7 +39,7 @@ jobs:
         if: always() && hashFiles('static-analysis.md') != ''
         run: cat static-analysis.md >> "$GITHUB_STEP_SUMMARY"
       - name: Upload successful report
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: static-analysis
           path: static-analysis.md
